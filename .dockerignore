@@ -1,0 +1,11 @@
+node_modules
+coverage
+reports
+.scannerwork
+.git
+.github
+Jenkinsfile
+docs
+tests
+*.md
+.env
