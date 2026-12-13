@@ -14,9 +14,30 @@
     "jest-junit": "^17.0.0"
   },
   "jest": {
-  "testEnvironment": "node",
-  "collectCoverage": true,
-  "collectCoverageFrom": ["src/**/*.js"],
-  "coverageReporters": ["text", "lcov", "html"]
-}
+    "testEnvironment": "node",
+    "collectCoverage": true,
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
+    "coverageReporters": [
+      "text",
+      "lcov",
+      "html"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "lines": 80
+      }
+    },
+    "reporters": [
+      "default",
+      [
+        "jest-junit",
+        {
+          "outputDirectory": "reports",
+          "outputName": "junit.xml"
+        }
+      ]
+    ]
+  }
 }
