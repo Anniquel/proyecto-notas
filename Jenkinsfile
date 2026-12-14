@@ -1,4 +1,5 @@
-
+// v2
+pipeline {
   agent any
 
   tools {
@@ -17,7 +18,7 @@
 
   options {
     skipDefaultCheckout()
-    timeout(time: 20, unit: 'MINUTES')
+    timeout(time: 20, unit: 'MINUTES')   // 20 y no 15: la primera ejecución descarga Node, el escáner y la BD de Trivy
   }
 
   stages {
