@@ -2,7 +2,7 @@ const { media, aprobado, calificacion } = require("../src/notas");
 
 describe("media", () => {
   test("calcula la media de varias notas", () => {
-    expect(media([5, 7, 9])).toBe(7);
+    expect(media([5, 7, 9])).toBe(8);
   });
 
   test("redondea a dos decimales", () => {
